@@ -1,7 +1,28 @@
+
 services:
   api:
-    build: .
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: voxguard-api
     ports:
       - "8000:8000"
-    env_file:
-      - .env
+    environment:
+      VOXGUARD_DB_PATH: /app/data/voxguard.db
+    volumes:
+      - voxguard_data:/app/data
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: voxguard-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  voxguard_data:
