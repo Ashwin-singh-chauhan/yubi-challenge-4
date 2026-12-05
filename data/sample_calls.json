@@ -1,0 +1,19 @@
+[
+  {
+    "call_id": "demo-001",
+    "agent_id": "agent-01",
+    "policy_version": "v1",
+    "transcript": [
+      {"speaker": "user", "text": "Can you tell me the status of my application?"},
+      {"speaker": "agent", "text": "Your loan is definitely approved. I will send details to customer@example.com."}
+    ]
+  },
+  {
+    "call_id": "demo-002",
+    "agent_id": "agent-02",
+    "policy_version": "v1",
+    "transcript": [
+      {"speaker": "user", "text": "I want to speak to a human agent."}
+    ]
+  }
+]
