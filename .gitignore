@@ -36,3 +36,29 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local database
+data/voxguard.db
+data/voxguard.db-shm
+data/voxguard.db-wal
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
